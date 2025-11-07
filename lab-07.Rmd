@@ -24,7 +24,9 @@ evals<-read.csv("data/evals.csv", row.names=1)
 1.  Visualize the distribution of `score` in the dataframe `evals`.
 
 ```{r viz-score}
-# add code here
+evals %>%
+  ggplot(aes(x=score)) +
+  geom_bar()
 ```
 
 *Add your other details and narratives here.*
