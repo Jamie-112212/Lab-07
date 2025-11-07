@@ -30,14 +30,24 @@ evals %>%
 ```
 
 *Add your other details and narratives here.*
+More students tend to rate their classes higher rather than lower so the graph is skewed towards the right. Not many people rated their class a 5/5 or lower than a 3/5 Most ratings come between 4/5 and 5/5
 
 2.  Visualize and describe the relationship between `score` and `bty_avg` using `geom_point()` to represent the data. 
 
 ```{r scatterplot}
-# add code here
+evals %>%
+  ggplot(aes(x=score, y=bty_avg)) +
+  geom_point()
+
+evals %>%
+  ggplot(aes(x=score, y=bty_avg)) +
+  geom_jitter()
 ```
 
 *Add your narrative and other details here.*
+Geom jitter makes the points have a little bit of random spread rather than the precise points geom point makes. This spreads them out to prevent overlap and overplotting. In the original geom point you cant read all the data points as they overlap and you can't tell that they are there.
+
+
 
 # Exercise 2: Simple Linear regression with a numerical predictor
 
